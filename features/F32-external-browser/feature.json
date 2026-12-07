@@ -1,0 +1,22 @@
+{
+ "id": "F32",
+ "key": "kUseExternalBrowserKey",
+ "title": "링크를 기본 브라우저로 열기",
+ "detail": "일반 웹 링크를 카카오톡 안 브라우저 대신 기본 브라우저로 열기",
+ "section": "링크·개인정보",
+ "risk": "low",
+ "restart": false,
+ "privacy": false,
+ "mechanism": ["O", "H"],
+ "sites": [
+  "browser.route.app_navigator_move",
+  "browser.route.kao_init",
+  "browser.route.kao_appear",
+  "browser.route.talk_base_load",
+  "browser.route.talk_browser_view_did_load"
+ ],
+ "needs": [],
+ "after": [],
+ "exceptions": ["EX-BRW1", "EX-BRW2", "EX-BRW3"],
+ "installer": "KTCV2Install_F32"
+}

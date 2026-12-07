@@ -1,0 +1,24 @@
+{
+ "id": "F35",
+ "key": null,
+ "title": "직접 전송 후 읽음 버튼 정리",
+ "detail": "내가 보낸 메시지가 전송 완료되면 읽음 보내기 버튼을 정리",
+ "section": null,
+ "risk": "high",
+ "restart": true,
+ "privacy": false,
+ "mechanism": [
+  "N"
+ ],
+ "sites": [],
+ "optional_sites": [
+  "read.table.sent_transition",
+  "read.table.sent_transition_body"
+ ],
+ "needs": [
+  "F34"
+ ],
+ "after": [],
+ "exceptions": [],
+ "installer": "KTCV2Install_F35"
+}

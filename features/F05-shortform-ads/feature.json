@@ -1,0 +1,24 @@
+{
+ "id": "F05",
+ "key": "kFilterShortFormTabAdsKey",
+ "title": "숏폼 탭 광고 숨김",
+ "detail": "숏폼 콘텐츠는 유지하고 광고만 제거",
+ "section": "광고·추천 숨김",
+ "risk": "medium",
+ "restart": false,
+ "privacy": false,
+ "mechanism": ["O"],
+ "sites": [
+  "shortform.ad_cell.fields",
+  "shortform.container.scroll_dispatch",
+  "shortform.container.end_decelerating_body",
+  "shortform.container.will_display",
+  "shortform.container.end_decelerating",
+  "shortform.container.end_dragging"
+ ],
+ "optional_sites": ["shortform.container.will_display_body"],
+ "needs": [],
+ "after": [],
+ "exceptions": ["EX-SF1"],
+ "installer": "KTCV2Install_F05"
+}

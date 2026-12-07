@@ -1,0 +1,30 @@
+{
+ "id": "F11",
+ "key": "kDisableOpenChatCollapseKey",
+ "title": "오픈채팅 목록 모두 표시",
+ "detail": "접기와 더보기 없이 모든 채팅방 표시",
+ "section": "목록 보기",
+ "risk": "medium",
+ "restart": false,
+ "privacy": false,
+ "mechanism": ["O"],
+ "sites": [
+  "openchat.fold.controller_view_did_load",
+  "openchat.fold.controller_view_will_appear",
+  "openchat.fold.controller_will_display_footer",
+  "openchat.fold.controller_footer_height",
+  "openchat.fold.footer_init_reuse",
+  "openchat.fold.footer_init_coder",
+  "openchat.fold.footer_toggle_action"
+ ],
+ "optional_sites": [
+  "openchat.fold.controller_fields",
+  "openchat.fold.footer_fields",
+  "openchat.fold.now_controller_fields",
+  "openchat.fold.now_footer_fields"
+ ],
+ "needs": [],
+ "after": [],
+ "exceptions": ["EX-AD6", "EX-FOLD1"],
+ "installer": "KTCV2Install_F11"
+}

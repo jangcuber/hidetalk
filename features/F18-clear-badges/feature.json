@@ -1,0 +1,34 @@
+{
+ "id": "F18",
+ "key": "kClearReadStatusBadgesKey",
+ "title": "방을 보면 알림 배지 지우기",
+ "detail": "읽음 상태 숨김과 함께 사용 · 방에서 본 메시지의 알림 배지를 지움",
+ "section": "읽음·입력 상태",
+ "risk": "high",
+ "restart": true,
+ "privacy": false,
+ "mechanism": [
+  "N"
+ ],
+ "sites": [
+  "unread.chat.unread_count_getter",
+  "receipts.chat.id",
+  "read.chat.last_read_getter",
+  "unread.chat.last_message_getter",
+  "badge.chat.update_unread_count",
+  "badge.openchat.update_unread_count"
+ ],
+ "needs": [
+  "F17",
+  "svc.unread_count"
+ ],
+ "after": [
+  "F15"
+ ],
+ "exceptions": ["EX-BADGE1", "EX-BADGE2", "EX-BADGE3", "EX-BADGE4", "EX-BADGE5", "EX-BADGE6", "EX-BADGE7"],
+ "installer": "KTCV2Install_F18",
+ "links": [
+  "F15",
+  "F34"
+ ]
+}

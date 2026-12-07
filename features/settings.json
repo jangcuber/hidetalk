@@ -1,0 +1,4 @@
+{
+ "about": "Order of the feature groups on the settings root page (2026-12-04). Each feature names its group in feature.json `section`; codegen checks that every group used is listed here once. Rows inside a group follow the feature ids.",
+ "sections": ["메시지", "읽음·입력 상태", "광고·추천 숨김", "하단 탭", "더보기 메뉴", "목록 보기", "오픈채팅", "사진·프로필", "링크·개인정보", "설정 열기"]
+}

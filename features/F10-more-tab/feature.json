@@ -1,0 +1,17 @@
+{
+ "id": "F10",
+ "key": "kHideMoreBottomTabKey",
+ "title": "더보기 탭 숨김",
+ "detail": "하단 더보기 버튼만 제거",
+ "section": "하단 탭",
+ "risk": "low",
+ "restart": false,
+ "privacy": false,
+ "mechanism": ["O"],
+ "sites": [],
+ "optional_sites": ["tabbar.main.touch_up_inside", "tabbar.talk_tab.set_visible", "tabbar.talk_tab.id"],
+ "needs": ["svc.main_tabbar"],
+ "after": [],
+ "exceptions": ["EX-TAB1", "EX-TAB2", "EX-TAB3"],
+ "installer": "KTCV2Install_F10"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "F28",
+ "key": "kHideMoreNowKey",
+ "title": "Now 숨김",
+ "detail": "더보기의 Now 항목 제거",
+ "section": "더보기 메뉴",
+ "risk": "low",
+ "restart": true,
+ "privacy": false,
+ "mechanism": ["N"],
+ "sites": ["more.now.content_branch"],
+ "optional_sites": [
+  "more.now.empty_metadata",
+  "more.optional_none_store"
+ ],
+ "needs": [],
+ "after": [],
+ "exceptions": ["EX-MORE3"],
+ "installer": "KTCV2Install_F28"
+}

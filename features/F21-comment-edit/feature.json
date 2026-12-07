@@ -1,0 +1,31 @@
+{
+ "id": "F21",
+ "key": "kAllowThreadReplyEditingKey",
+ "title": "본문에서 내 댓글 수정",
+ "detail": "오픈채팅 본문에서 내 스레드 댓글을 길게 눌러 수정 · 수정 가능 시간 등 조건은 카카오톡과 같음",
+ "section": "오픈채팅",
+ "risk": "medium",
+ "restart": false,
+ "privacy": false,
+ "mechanism": ["N"],
+ "sites": [
+  "direct_comment.direct_comment_edit.ranges.00",
+  "direct_comment.direct_comment_edit.ranges.01",
+  "direct_comment.direct_comment_edit.ranges.02",
+  "direct_comment.direct_comment_edit.ranges.04",
+  "direct_comment.direct_comment_edit.ranges.05",
+  "direct_comment.policy_call_a",
+  "direct_comment.policy_call_b",
+  "history.fields.chat_message",
+  "history.fields.openchat_message_record"
+ ],
+ "optional_sites": [
+  "direct_comment.direct_comment_edit.ranges.03",
+  "direct_comment.policy_epilogue",
+  "direct_comment.handler_fields_direct"
+ ],
+ "needs": [],
+ "after": [],
+ "exceptions": ["EX-CMT1", "EX-CMT2", "EX-CMT3"],
+ "installer": "KTCV2Install_F21"
+}

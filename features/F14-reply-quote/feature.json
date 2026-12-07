@@ -1,0 +1,57 @@
+{
+ "id": "F14",
+ "key": "kEditReplyQuoteKey",
+ "title": "답장 인용문 편집",
+ "detail": "답장할 때 뜨는 인용 미리보기를 길게 눌러 문구 수정 · 입장·퇴장 알림 답장과 오픈채팅 스레드도 지원",
+ "section": "메시지",
+ "risk": "high",
+ "restart": false,
+ "privacy": false,
+ "mechanism": [
+  "O",
+  "N"
+ ],
+ "sites": [
+  "quote.composer.send_button",
+  "quote.reply_preview.init_frame",
+  "quote.fields.talk_open_chat",
+  "quote.fields.reply_preview",
+  "history.fields.chat_message",
+  "history.fields.message_record",
+  "history.fields.openchat_message_record",
+  "history.crypto.decrypt",
+  "feed_cell.fields.view_only_message_record",
+  "quote.fields.bottom_attach_controller",
+  "quote.fields.bottom_attach_view"
+ ],
+ "optional_sites": [
+  "quote.fields.preview_base",
+  "receipts.fields.base_chatting_controller",
+  "quote.quick_preview.init_frame",
+  "quote.fields.quick_preview",
+  "quote.fields.base_thread_controller",
+  "quote.root.context_source_getter",
+  "quote.root.shared_exit",
+  "quote.root.retain_x19_stub",
+  "quote.root.context_caller",
+  "quote.root.quick_main_send",
+  "quote.fields.chat_input_controller",
+  "quote.fields.room_bar_controller",
+  "quote.bar.reply_attachment_builder",
+  "quote.bar.feed_attachment_builder"
+ ],
+ "needs": [],
+ "after": [],
+ "exceptions": [
+  "EX-QUO1",
+  "EX-QUO2",
+  "EX-QUO3",
+  "EX-QUO4",
+  "EX-QUO5",
+  "EX-QUO6",
+  "EX-QUO7",
+  "EX-QUO8",
+  "EX-QUO9"
+ ],
+ "installer": "KTCV2Install_F14"
+}

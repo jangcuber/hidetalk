@@ -1,0 +1,52 @@
+{
+ "id": "F34",
+ "key": null,
+ "title": "수동 읽음 보내기",
+ "detail": "읽음 상태 숨김이 켜져 있을 때 방 상단의 읽음 보내기 버튼",
+ "section": null,
+ "risk": "high",
+ "restart": true,
+ "privacy": false,
+ "mechanism": [
+  "N"
+ ],
+ "sites": [
+  "read.loco_client.shared_address",
+  "read.loco_client.once_init",
+  "read.sync_badge.entry",
+  "read.sync_badge.completion_thunk",
+  "read.relay.send",
+  "read.relay.send_body",
+  "read.room.view_did_appear",
+  "read.room.view_did_appear_body",
+  "read.room.manager_shared",
+  "read.room.current_chat_room_id",
+  "read.table.is_scroll_on_bottom",
+  "read.table.is_scroll_on_bottom_body",
+  "receipts.table.my_user_id",
+  "unread.chat.last_message_getter"
+ ],
+ "optional_sites": [
+  "read.loco_client.once_check",
+  "read.sync_badge.relay_thunk",
+  "read.sync_badge.completion_box",
+  "read.room.manager_shared_body",
+  "read.room.current_chat_room_id_body"
+ ],
+ "needs": [
+  "F17"
+ ],
+ "after": [],
+ "exceptions": [
+  "EX-MAN1",
+  "EX-MAN2",
+  "EX-MAN3",
+  "EX-MAN4",
+  "EX-MAN5",
+  "EX-MAN6",
+  "EX-MAN7",
+  "EX-MAN8",
+  "EX-MAN9"
+ ],
+ "installer": "KTCV2Install_F34"
+}

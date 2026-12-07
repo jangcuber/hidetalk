@@ -1,0 +1,19 @@
+{
+ "id": "F07",
+ "key": "kHideCommunityTabKey",
+ "title": "오픈채팅 커뮤니티 숨김",
+ "detail": "커뮤니티·이벤트 피드 제거",
+ "section": "광고·추천 숨김",
+ "risk": "medium",
+ "restart": false,
+ "privacy": false,
+ "mechanism": ["O"],
+ "sites": [
+  "openchat.list.section_fields",
+  "openchat.list.item_fields"
+ ],
+ "needs": ["svc.snapshot"],
+ "after": [],
+ "exceptions": ["EX-AD5"],
+ "installer": "KTCV2Install_F07"
+}

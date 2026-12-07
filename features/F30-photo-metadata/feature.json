@@ -1,0 +1,27 @@
+{
+ "id": "F30",
+ "key": "kStripImageMetadataKey",
+ "title": "사진 위치·촬영 정보 제거",
+ "detail": "전송 복사본의 GPS·기기·촬영 정보 제거 · 방향과 화질 유지",
+ "section": "사진·프로필",
+ "risk": "medium",
+ "restart": false,
+ "privacy": true,
+ "mechanism": ["O", "H"],
+ "sites": [
+  "image_metadata.collage_paths_body",
+  "image_metadata.operation_start_body",
+  "image_metadata.fields.media_operation",
+  "image_metadata.fields.photo_operation",
+  "image_metadata.photo_path",
+  "image_metadata.collage_paths",
+  "image_metadata.operation_start"
+ ],
+ "optional_sites": [
+  "image_metadata.photo_path_body"
+ ],
+ "needs": [],
+ "after": [],
+ "exceptions": ["EX-META1", "EX-META2"],
+ "installer": "KTCV2Install_F30"
+}

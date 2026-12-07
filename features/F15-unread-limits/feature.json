@@ -1,0 +1,60 @@
+{
+ "id": "F15",
+ "key": "kDisableUnreadLimitsKey",
+ "title": "읽지 않음 수 제한 해제",
+ "detail": "채팅 목록과 말풍선에 300+·99 대신 실제 수 표시 · 300 이상은 정확히 셀 수 있을 때만",
+ "section": "메시지",
+ "risk": "high",
+ "restart": true,
+ "privacy": false,
+ "mechanism": [
+  "N"
+ ],
+ "sites": [
+  "unread.list.plus_branch",
+  "unread.group.cap_select",
+  "unread.live.cap_compare",
+  "unread.model.cap_select",
+  "unread.chat_format.plus_branch",
+  "unread.talk_chat_format.plus_branch",
+  "unread.chat.unread_count_getter",
+  "receipts.chat.id",
+  "read.chat.last_read_getter",
+  "unread.chat.last_message_getter"
+ ],
+ "needs": [
+  "svc.sql_query",
+  "svc.unread_count"
+ ],
+ "after": [
+  "F17",
+  "F34"
+ ],
+ "exceptions": ["EX-UNR1", "EX-UNR2", "EX-UNR3", "EX-UNR4", "EX-UNR5", "EX-UNR6", "EX-UNR7", "EX-UNR8", "EX-UNR10", "EX-UNR11", "EX-UNR12", "EX-UNR13"],
+ "installer": "KTCV2Install_F15",
+ "links": [
+  "F17"
+ ],
+ "optional_sites": [
+  "unread.profile_id.user_id_getter",
+  "unread.profile_id.epilogue",
+  "unread.profile_id.set_self",
+  "unread.profile_id.zero_meta"
+ ],
+ "variants": {
+  "data-service-cache": [
+   "unread.profile_id.cached_user_id_getter",
+   "unread.profile_id.cached_body",
+   "unread.profile_id.cached_once",
+   "unread.profile_id.cached_once_init",
+   "unread.profile_id.cached_load_self",
+   "unread.profile_id.cached_read",
+   "unread.profile_id.cached_queue_sync",
+   "unread.profile_id.cached_store_result",
+   "unread.profile_id.cached_stub_sync",
+   "unread.profile_id.cached_stub_once",
+   "unread.profile_id.cached_stub_retain_x20",
+   "unread.profile_id.cached_stub_release_x20"
+  ]
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "F33",
+ "key": "kDisableSentryKey",
+ "title": "오류 보고(Sentry) 끄기",
+ "detail": "카카오톡이 Sentry로 오류 보고를 보내지 않게 함",
+ "section": "링크·개인정보",
+ "risk": "low",
+ "restart": true,
+ "privacy": true,
+ "mechanism": ["O"],
+ "sites": [
+  "sentry.internal.start_with_options",
+  "sentry.internal.start_with_configure_options"
+ ],
+ "variants": {
+  "swift-wrapper": [
+   "sentry.public.start_with_options",
+   "sentry.public.start_with_configure_options"
+  ]
+ },
+ "needs": [],
+ "after": [],
+ "exceptions": ["EX-SEN1", "EX-SEN2", "EX-SEN3"],
+ "installer": "KTCV2Install_F33"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "F23",
+ "key": "kOpenChatFeedReplyWithCaptionKey",
+ "title": "입장·퇴장 알림에 답글 달기",
+ "detail": "입장·퇴장 알림을 왼쪽으로 밀어 답글 작성 · 인용문에 입장·퇴장 문구 포함",
+ "section": "오픈채팅",
+ "risk": "medium",
+ "restart": false,
+ "privacy": false,
+ "mechanism": [
+  "N"
+ ],
+ "sites": [],
+ "optional_sites": [
+  "feed_reply.feed_reply.ranges.06",
+  "feed_reply.feed_reply.ranges.07",
+  "feed_reply.feed_reply.ranges.00",
+  "feed_reply.feed_reply.ranges.01",
+  "feed_reply.owner.reply_witness",
+  "feed_reply.owner.reply_action",
+  "feed_reply.owner.reply_prepare",
+  "feed_reply.owner.reply_source",
+  "feed_reply.owner.begin_reply_mode",
+  "feed_profile.ranges.10",
+  "feed_profile.fields.open_chatting_view_controller"
+ ],
+ "needs": [
+  "svc.feed_cell"
+ ],
+ "after": [
+  "F22"
+ ],
+ "exceptions": [
+  "EX-FEED1",
+  "EX-FEED2",
+  "EX-FEED3",
+  "EX-FEED4",
+  "EX-FEED5"
+ ],
+ "installer": "KTCV2Install_F23",
+ "links": [
+  "F14"
+ ]
+}

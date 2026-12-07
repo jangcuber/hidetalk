@@ -1,0 +1,22 @@
+{
+ "id": "F29",
+ "key": "kHideMorePayKey",
+ "title": "Pay 숨김",
+ "detail": "더보기의 Pay 항목 제거",
+ "section": "더보기 메뉴",
+ "risk": "low",
+ "restart": true,
+ "privacy": false,
+ "mechanism": ["N"],
+ "sites": ["more.pay.content_branch"],
+ "optional_sites": [
+  "more.pay.empty_metadata",
+  "more.pay.empty_arguments",
+  "more.optional_none_store",
+  "more.pay.empty_value_init"
+ ],
+ "needs": [],
+ "after": [],
+ "exceptions": ["EX-MORE3"],
+ "installer": "KTCV2Install_F29"
+}

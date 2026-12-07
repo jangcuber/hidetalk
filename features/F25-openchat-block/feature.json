@@ -1,0 +1,25 @@
+{
+ "id": "F25",
+ "key": "kAllowOpenChatManagersBlockKey",
+ "title": "관리자 멤버 차단 허용",
+ "detail": "내보내기 옆에 멤버 차단 버튼 추가 · 관리 권한 조건은 그대로 · 부방장만 실제로 차단되고 방장이 누르면 서버가 거절함",
+ "section": "오픈채팅",
+ "risk": "medium",
+ "restart": true,
+ "privacy": false,
+ "mechanism": ["N"],
+ "sites": [
+  "native.openchat_manager_block",
+  "openchat_admin.manager_block_menu.boundaries.00",
+  "openchat_admin.manager_block_menu.boundaries.04"
+ ],
+ "optional_sites": [
+  "openchat_admin.manager_block_menu.boundaries.01",
+  "openchat_admin.manager_block_menu.boundaries.02",
+  "openchat_admin.manager_block_menu.boundaries.03"
+ ],
+ "needs": [],
+ "after": [],
+ "exceptions": ["EX-ADM1"],
+ "installer": "KTCV2Install_F25"
+}

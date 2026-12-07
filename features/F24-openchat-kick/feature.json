@@ -1,0 +1,18 @@
+{
+ "id": "F24",
+ "key": "kAlwaysShowOpenChatKickButtonKey",
+ "title": "강퇴 버튼 항상 표시",
+ "detail": "나간 멤버에게도 강퇴 버튼 표시 · 관리 권한 조건은 그대로",
+ "section": "오픈채팅",
+ "risk": "medium",
+ "restart": true,
+ "privacy": false,
+ "mechanism": ["N"],
+ "sites": [
+  "native.openchat_host_kick_display"
+ ],
+ "needs": [],
+ "after": [],
+ "exceptions": [],
+ "installer": "KTCV2Install_F24"
+}

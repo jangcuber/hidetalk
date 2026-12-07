@@ -1,0 +1,21 @@
+{
+ "id": "F04",
+ "key": "kFilterFriendFeedShortFormKey",
+ "title": "피드 숏폼 숨김",
+ "detail": "친구 피드의 숏폼 추천 항목 제거",
+ "section": "광고·추천 숨김",
+ "risk": "medium",
+ "restart": false,
+ "privacy": false,
+ "mechanism": ["O"],
+ "sites": [
+  "friends_feed.section_type_fields",
+  "friends_feed.item_type_fields",
+  "friends_list.section_type_fields",
+  "friends_list.item_type_fields"
+ ],
+ "needs": ["svc.snapshot"],
+ "after": [],
+ "exceptions": ["EX-AD5"],
+ "installer": "KTCV2Install_F04"
+}

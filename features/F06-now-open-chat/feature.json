@@ -1,0 +1,39 @@
+{
+ "id": "F06",
+ "key": "kHideShortFormTabKey",
+ "title": "지금 탭 숏폼·브랜드 숨김",
+ "detail": "지금 탭을 오픈채팅으로 열고 추천 칩 제거",
+ "section": "광고·추천 숨김",
+ "risk": "medium",
+ "restart": false,
+ "privacy": false,
+ "mechanism": ["O"],
+ "sites": [
+  "now_tab.container.will_appear_body",
+  "now_tab.container.did_appear_body",
+  "now_tab.container.view_will_appear",
+  "now_tab.container.view_did_appear"
+ ],
+ "optional_sites": [
+  "now_tab.brand_chip.intrinsic_content_size",
+  "now_tab.short_chip.intrinsic_content_size",
+  "now_tab.header.chip_build",
+  "now_tab.header.did_move_to_window_body",
+  "now_tab.open_chip.activate_body",
+  "now_tab.open_chip.accessibility_activate",
+  "now_tab.header.did_move_to_window",
+  "tabbar.main.touch_up_inside",
+  "now_tab.header.hit_test",
+  "now_tab.header.chips_init",
+  "now_tab.header.open_chat_action",
+  "now_tab.header.chip_action_send",
+  "now_tab.header.fields",
+  "now_tab.chip_tab.is_selected",
+  "tabbar.main.should_select",
+  "tabbar.main.should_select_body"
+ ],
+ "needs": ["svc.tabbar_touch"],
+ "after": [],
+ "exceptions": ["EX-NOW1", "EX-NOW2", "EX-NOW3"],
+ "installer": "KTCV2Install_F06"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "F20",
+ "key": "kGhostModeKey",
+ "title": "입력 중 상태 숨김",
+ "detail": "상대방에게 입력 중 상태를 보내지 않음",
+ "section": "읽음·입력 상태",
+ "risk": "medium",
+ "restart": false,
+ "privacy": true,
+ "mechanism": ["N"],
+ "sites": [
+  "typing.ghost_mode.request",
+  "typing.ghost_mode.witness"
+ ],
+ "needs": [],
+ "after": [],
+ "exceptions": ["EX-TYP1"],
+ "installer": "KTCV2Install_F20"
+}

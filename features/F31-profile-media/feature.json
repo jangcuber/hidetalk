@@ -1,0 +1,32 @@
+{
+ "id": "F31",
+ "key": "kEnableProfileMediaSaveKey",
+ "title": "프로필 미디어 길게 눌러 저장",
+ "detail": "현재·예전 프로필 사진·배경·동영상을 확인 후 저장",
+ "section": "사진·프로필",
+ "risk": "low",
+ "restart": false,
+ "privacy": false,
+ "mechanism": ["O", "H"],
+ "sites": [
+  "profile_media.fields.profile_picture_viewer",
+  "profile_media.fields.abstract_image_controller",
+  "profile_media.fields.zoom_image_view",
+  "profile_media.fields.post_detail_video_cell",
+  "profile_media.fields.profile_media_view",
+  "profile_media.fields.home_media_detail",
+  "profile_media.picture_viewer_load",
+  "profile_media.image_controller_load",
+  "profile_media.home_media_load",
+  "profile_media.history_appear"
+ ],
+ "optional_sites": [
+  "profile_media.fields.post_detail_image_cell",
+  "profile_media.fields.post_detail_aspect_image",
+  "profile_media.fields.post_detail_image_cell_direct"
+ ],
+ "needs": [],
+ "after": [],
+ "exceptions": ["EX-PROF1"],
+ "installer": "KTCV2Install_F31"
+}

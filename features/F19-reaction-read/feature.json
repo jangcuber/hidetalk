@@ -1,0 +1,29 @@
+{
+ "id": "F19",
+ "key": "kReadOnReactionKey",
+ "title": "공감하면 읽음 보내기",
+ "detail": "읽음 상태 숨김과 함께 사용 · 공감을 누르면 그 메시지까지 읽음을 보냄",
+ "section": "읽음·입력 상태",
+ "risk": "high",
+ "restart": true,
+ "privacy": false,
+ "mechanism": [
+  "N"
+ ],
+ "sites": [],
+ "optional_sites": [
+  "reaction.request.entry",
+  "reaction.request.resume",
+  "reaction.request.params_encoder",
+  "reaction.request.toggle"
+ ],
+ "needs": [
+  "F34"
+ ],
+ "after": [],
+ "exceptions": [
+  "EX-REA1",
+  "EX-REA2"
+ ],
+ "installer": "KTCV2Install_F19"
+}

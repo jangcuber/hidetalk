@@ -1,0 +1,55 @@
+{
+ "id": "F22",
+ "key": "kOpenChatFeedProfileKey",
+ "title": "입장·퇴장 알림에서 프로필 열기",
+ "detail": "오픈채팅 입장·퇴장 알림의 이름을 누르면 그 사람 프로필 열기",
+ "section": "오픈채팅",
+ "risk": "high",
+ "restart": false,
+ "privacy": false,
+ "mechanism": [
+  "N"
+ ],
+ "sites": [
+  "feed_profile.conversion",
+  "feed_profile.conversion.2",
+  "feed_profile.abi.member_allocating_init",
+  "feed_profile.abi.member_helpers",
+  "feed_profile.abi.member_metadata",
+  "feed_profile.abi.stub_alloc_object",
+  "feed_profile.abi.stub_begin_access",
+  "feed_profile.abi.stub_unknown_object_retain",
+  "feed_profile.abi.stub_weak_load_strong",
+  "feed_profile.member_conversion",
+  "feed_profile.ranges.00",
+  "feed_profile.ranges.02",
+  "history.abi.stub_get_object_type",
+  "history.abi.stub_unknown_object_release",
+  "feed_profile.fields.feed_cell_label",
+  "feed_profile.fields.open_chatting_view_controller",
+  "feed_profile.fields.open_link_member",
+  "feed_profile.fields.talk_open_link_member",
+  "feed_profile.fields.talk_open_link_user",
+  "feed_profile.fields.talk_user",
+  "feed_profile.ranges.09",
+  "feed_profile.ranges.10"
+ ],
+ "optional_sites": [
+  "feed_profile.ranges.01",
+  "feed_profile.abi.begin_access",
+  "feed_profile.abi.release_x21",
+  "feed_profile.ranges.03",
+  "feed_profile.ranges.04",
+  "feed_profile.abi.optional_tag_test",
+  "feed_profile.abi.record_getter",
+  "feed_profile.ranges.13",
+  "feed_profile.ranges.14",
+  "feed_profile.fields.join_user_entry"
+ ],
+ "needs": [
+  "svc.feed_cell"
+ ],
+ "after": [],
+ "exceptions": [],
+ "installer": "KTCV2Install_F22"
+}

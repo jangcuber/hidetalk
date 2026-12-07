@@ -1,0 +1,33 @@
+{
+ "id": "F02",
+ "key": "kShowClassicFriendsKey",
+ "title": "기존 친구 목록 사용",
+ "detail": "기존 친구 목록을 유지하고 하단 친구 탭 재선택으로 전환하지 않음",
+ "section": "목록 보기",
+ "risk": "medium",
+ "restart": false,
+ "privacy": false,
+ "mechanism": ["O"],
+ "sites": [
+  "classic_friends.classic_init",
+  "classic_friends.classic_init_body",
+  "classic_friends.host_view_did_load",
+  "classic_friends.host_view_did_load_body",
+  "classic_friends.host_view_will_appear",
+  "classic_friends.host_view_will_appear_body",
+  "classic_friends.host_view_did_appear"
+ ],
+ "optional_sites": [
+  "classic_friends.host_view_did_appear_body",
+  "classic_friends.host_isolation_thunk",
+  "classic_friends.host_isolation_thunk_bool",
+  "classic_friends.tab_touch_up_body",
+  "tabbar.main.touch_up_inside",
+  "tabbar.main.should_select",
+  "tabbar.main.should_select_body"
+ ],
+ "needs": ["svc.tabbar_touch"],
+ "after": [],
+ "exceptions": ["EX-FR1", "EX-FR2"],
+ "installer": "KTCV2Install_F02"
+}

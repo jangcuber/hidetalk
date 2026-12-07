@@ -1,0 +1,27 @@
+{
+ "id": "F26",
+ "key": "kHideMoreWalletKey",
+ "title": "지갑 탭 숨김",
+ "detail": "더보기 상단의 지갑 탭 제거",
+ "section": "더보기 메뉴",
+ "risk": "low",
+ "restart": false,
+ "privacy": false,
+ "mechanism": ["O"],
+ "sites": [
+  "more.chips.select_body",
+  "more.chips.view_fields",
+  "more.chips.select_thunk"
+ ],
+ "optional_sites": [
+  "more.chips.content_type_fields",
+  "tabbar.main.touch_up_inside",
+  "more.chips.item_type_fields",
+  "tabbar.main.should_select",
+  "tabbar.main.should_select_body"
+ ],
+ "needs": ["svc.snapshot", "svc.more_chips"],
+ "after": [],
+ "exceptions": ["EX-MORE1", "EX-MORE2"],
+ "installer": "KTCV2Install_F26"
+}

@@ -1,0 +1,57 @@
+{
+ "id": "F36",
+ "key": "kLocalMessageHistoryKey",
+ "title": "저장된 인용 갱신",
+ "detail": "수정된 원문을 인용한 답장의 인용 줄을 현재 원문으로 표시(수정 이전 내용 보기에 딸림)",
+ "section": null,
+ "risk": "high",
+ "restart": false,
+ "privacy": false,
+ "mechanism": [
+  "N"
+ ],
+ "sites": [
+  "saved_quote.view.quote_text_getter",
+  "saved_quote.source_view.format",
+  "saved_quote.abi.inner_getter",
+  "saved_quote.abi.stub_bridge_retain",
+  "saved_quote.abi.stub_bridge_release",
+  "saved_quote.abi.stub_objc_release_x23",
+  "saved_quote.fields.reply_message",
+  "history.fields.chat_message",
+  "history.fields.message_record",
+  "history.fields.openchat_message_record",
+  "history.crypto.decrypt",
+  "receipts.fields.chat_bubble_cell",
+  "receipts.fields.bubble_coordinator",
+  "receipts.fields.submenu_handler"
+ ],
+ "optional_sites": [
+  "saved_quote.abi.result_move",
+  "saved_quote.abi.retain_x19",
+  "saved_quote.abi.release_x22",
+  "saved_quote.abi.release_x19",
+  "saved_quote.abi.release_x20",
+  "saved_quote.abi.release_x21",
+  "saved_quote.abi.inner_result",
+  "saved_quote.abi.inner_call"
+ ],
+ "needs": [
+  "svc.sql_text",
+  "F13"
+ ],
+ "after": [],
+ "exceptions": [
+  "EX-SQ1",
+  "EX-SQ2",
+  "EX-QUO2",
+  "EX-SQ3",
+  "EX-SQ4",
+  "EX-SQ5",
+  "EX-SQ6"
+ ],
+ "installer": "KTCV2Install_F36",
+ "links": [
+  "F13"
+ ]
+}
